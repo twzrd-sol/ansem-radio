@@ -1,4 +1,4 @@
-/** Extracted from wzrd-final crates/stream/src/twitch.rs parse_irc_line. No logins or legacy weights. */
+/** Extracted from TWZRD's private IRC line parser. No logins or legacy weights. */
 
 import { createHash, createHmac } from "node:crypto";
 
