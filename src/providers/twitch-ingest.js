@@ -1,4 +1,4 @@
-/** Extracted from wzrd-final twitch_attention.rs @ 45ac7018. No claims. */
+/** Extracted from TWZRD's private Twitch attention code. No claims. */
 
 export function nextIrcBackoffSeconds(currentSeconds) {
   const current = Number(currentSeconds);
